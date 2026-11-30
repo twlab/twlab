@@ -7,6 +7,12 @@ date: 2018-02-22T17:01:34+07:00
 ---
 
 
+{{< badge src = https://doi.org/10.1016/j.aibm.2026.100005 >}}
+
+- [A Perspective: Artificial intelligence for pangenome biology and precision medicine](https://doi.org/10.1016/j.aibm.2026.100005)\
+   Daofeng Li, Xin Wang, Jiawei Shen, Chanrung Seng, Wenjin Zhang, Juan F. Macias-Velasco, Ting Wang  \
+  AI Biology & Medicine, 2026 Nov 28, 100005
+
 {{< badge src = https://doi.org/10.1038/s41588-026-02842-1 >}}
 
 - [A draft mouse pangenome graph reference](https://doi.org/10.1038/s41588-026-02842-1)\
