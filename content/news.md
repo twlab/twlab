@@ -3,7 +3,7 @@ title: 'News'
 date: 2018-02-22T17:01:34+07:00
 ---
 
-11-28-2026. Daofeng’s perspective "Artificial intelligence for pangenome biology and precision medicine" is [online at AI Biology & Medicine](https://doi.org/10.1016/j.aibm.2026.100005). Xin, Jiawei, Chanrung, Wenjin, Juan, and Ting are co-authors. Congratulations!!
+11-28-2026. Daofeng’s perspective "Artificial intelligence for pangenome biology and precision medicine" is [online at AI Biology & Medicine](https://doi.org/10.1016/j.aibm.2026.100005). Xin, Jiawei, Chad, Wenjin, Juan, and Ting are co-authors. Congratulations!!
 
 11-23-2026. Juan’s paper "A draft mouse pangenome graph reference" is [online at Nature Genetics](https://doi.org/10.1038/s41588-026-02842-1). Congratulations Juan and all co-authors!
 
