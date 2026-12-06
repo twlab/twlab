@@ -7,6 +7,12 @@ date: 2018-02-22T17:01:34+07:00
 ---
 
 
+{{< badge src = https://doi.org/10.1016/j.cell.2026.11.010 >}}
+
+- [Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres](https://doi.org/10.1016/j.cell.2026.11.010)\
+   Shihua Dong, Xiaoyun Xing, Monika Cechova, Hailey Loucks, Selvamani Vijayalingam, Amber Neilson, Monica Sentmanat, Ling Zhang, Turan Tufan, Christopher Markovic, Juan F. Macias-Velasco, Chanrung Seng, Tianjie Liu, Zheng Dong, Benpeng Miao, Wenjin Zhang, Chad Tomlinson, Heather Schmidt, Renjie Shang, Edward A. Belter Jr, Ming Hu, Daofeng Li, Catrina Fronick, Robert Fulton, Helen McNeill, Mengcheng Shen, Xiaoxia Cui, Nathan O. Stitziel, Karen H. Miga, Ting Wang  \
+  Cell, 2026 Dec 3
+
 {{< badge src = https://doi.org/10.1016/j.aibm.2026.100005 >}}
 
 - [A Perspective: Artificial intelligence for pangenome biology and precision medicine](https://doi.org/10.1016/j.aibm.2026.100005)\
